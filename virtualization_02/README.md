@@ -2,7 +2,7 @@
 
 - 기간: 2026-12 ~
 - 학습 목적: Proxmox VE가 KVM/QEMU·LXC·ZFS·리눅스 브리지·corosync를 어떻게 엮는지, 설정 한 줄이 실제로 무엇을 바꾸는지 이해한다.
-- 범위: 022 ~ 055 (34편)
+- 범위: 022 ~ 060 (39편)
 - 순서: 본편 앞에 그 본편이 처음 필요로 하는 기초 지식 글을 끼워 넣었어요. 번호 순서대로 읽거나 들으면 돼요.
 - 글 안의 `[05]`, `[B07]` 같은 표기는 티스토리 연재 번호예요. 아래 표의 "연재 번호"로 찾으면 돼요.
 
@@ -42,6 +42,11 @@
 | [053](053-distributed-systems-basics.md) | B09 | 기초 지식 | 분산 시스템 기초: 장애 감지, 과반수, 리스, 펜싱, Paxos/Raft |
 | [054](054-corosync-quorum.md) | 28 | 본편 | 과반수가 아니면 아무것도 못 한다: Corosync와 quorum |
 | [055](055-pmxcfs.md) | 29 | 본편 | /etc/pve는 진짜 디렉터리가 아니다: pmxcfs의 정체 |
+| [056](056-live-migration.md) | 30 | 본편 | 라이브 마이그레이션: 달리는 VM을 옮기는 법 |
+| [057](057-ha-manager.md) | 31 | 본편 | Proxmox HA: 죽은 노드를 확실히 죽이는 법 |
+| [058](058-ceph-basics.md) | 32 | 본편 | Ceph: 데이터 위치를 찾지 않고 계산하는 스토리지 |
+| [059](059-pci-passthrough-sriov.md) | 33 | 본편 | PCI 패스스루와 SR-IOV: 진짜 장치를 VM에 넘겨주는 법 |
+| [060](060-performance-tuning.md) | 34 | 본편 | Proxmox 성능 튜닝: 원리로 고르는 체크리스트 |
 
 ## 음성으로 듣기 (Gemini Notebook / NotebookLM)
 
